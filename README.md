@@ -2,7 +2,7 @@
 **HCL Data Analytics Project (Project #14) | Python + Oracle Live SQL + Streamlit + Plotly + Power BI-Ready**
 
 > **Live Dashboard:** https://hospital-admissions-bed-occupancy-analytics-fdnd37euhjcwyapphx.streamlit.app/ 
-> **Demo Video:** `[Paste Demo Video link here]`  
+> **Demo Video:** https://drive.google.com/file/d/1vlH1-5qD7aWksKc00LGJSfi8a2R6JTy4/view?usp=drive_link  
 
 > **Dataset Notice:** All records in this repository are synthetic and created strictly for academic demonstration. They do not represent real patients and must not be used for clinical or operational decisions.
 
