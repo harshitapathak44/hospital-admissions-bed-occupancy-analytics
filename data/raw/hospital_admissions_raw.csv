@@ -1,0 +1,602 @@
+admission_id,patient_id,department,ward,admission_date,discharge_date,admission_type,gender,age,bed_capacity,status
+ADM0001,PAT0189,Pediatrics,Children Ward,2025-04-22,2025-04-28,Referral,Male,65,28,Discharged
+ADM0002,PAT0336,Cardiology,Cardiac Ward,2025-07-27,2025-07-29,Elective,Female,58,32,Discharged
+ADM0003,PAT0238,Neurology,Neuro Ward,2024-03-08,2024-03-09,Elective,Female,7,26,Discharged
+ADM0004,PAT0214,Oncology,Oncology Ward,2025-12-09,2025-12-11,Emergency,Male,4,24,Discharged
+ADM0005,PAT0416,General Medicine,Medical Ward,2024-09-24,2024-09-26,Emergency,Female,62,55,Discharged
+ADM0006,PAT0271,Neurology,Neuro Ward,2024-12-13,2024-12-13,Emergency,Male,64,26,Discharged
+ADM0007,PAT0167,Pediatrics,Children Ward,2025-09-06,2025-09-10,Emergency,Female,72,28,Discharged
+ADM0008,PAT0217,General Medicine,Medical Ward,2025-07-28,2025-07-29,Emergency,Female,52,55,Discharged
+ADM0009,PAT0203,General Medicine,Medical Ward,2025-04-22,2025-04-23,Elective,Male,72,55,Discharged
+ADM0010,PAT0426,Cardiology,Cardiac Ward,2024-08-09,2024-08-11,Emergency,Female,77,32,Discharged
+ADM0011,PAT0126, cardiology ,Neuro Ward,2025-10-31,2025-11-06,Elective,Female,38,26,Discharged
+ADM0012,PAT0299,Neurology,Neuro Ward,2025-08-17,2025-08-20,emergency ,Male,42,26,Discharged
+ADM0013,PAT0299,Cardiology,Cardiac Ward,2024-12-29,2025-01-04,Elective,Female,-4,32,Discharged
+ADM0014,PAT0197,Cardiology,Cardiac Ward,2024-03-04,not-a-date,Referral,Male,24,32,Discharged
+ADM0015,PAT0193,General Medicine,Medical Ward,2025-07-29,2025-08-01,Elective,Female,65,0,Discharged
+ADM0016,PAT0212,General Medicine,Medical Ward,2024-08-11,2024-08-13,Elective,Male,65,55,Discharged
+ADM0017,PAT0279,General Medicine,Medical Ward,2024-03-10,,Elective,Female,60,55,Admitted
+ADM0018,PAT0425,Cardiology,Cardiac Ward,2024-04-15,2024-04-16,Emergency,Male,53,32,Discharged
+ADM0019,PAT0412,Cardiology,Cardiac Ward,2024-04-20,2024-04-21,Elective,Male,40,32,Discharged
+ADM0020,PAT0234,General Medicine,Medical Ward,2025-11-15,2025-11-16,Elective,Female,47,55,Discharged
+ADM0021,PAT0385,Pediatrics,Children Ward,2024-01-08,2024-01-11,Elective,Female,22,28,Discharged
+ADM0022,PAT0419,General Medicine,Medical Ward,2025-04-26,2025-04-30,Emergency,Male,21,55,Discharged
+ADM0023,PAT0356,Orthopedics,Ortho Ward,2024-08-14,2024-08-21,Emergency,Male,82,40,Discharged
+ADM0024,PAT0416,Oncology,Oncology Ward,2024-07-05,2024-07-10,Referral,Male,90,24,Discharged
+ADM0025,PAT0384,Oncology,Oncology Ward,2024-06-12,2024-06-17,Elective,Female,80,24,Discharged
+ADM0026,PAT0014,General Medicine,Medical Ward,2024-03-09,2024-03-13,Elective,Female,12,55,Discharged
+ADM0027,PAT0258,Neurology,Neuro Ward,2024-09-25,2024-09-26,Referral,Male,40,26,Discharged
+ADM0028,PAT0416,Cardiology,Cardiac Ward,2024-04-15,2024-04-24,Elective,Male,11,32,Discharged
+ADM0029,PAT0086,General Medicine,Medical Ward,2024-10-31,2024-11-03,Emergency,Female,52,55,Discharged
+ADM0030,PAT0135,Orthopedics,Ortho Ward,2025-11-08,2025-11-11,Emergency,Male,87,40,Discharged
+ADM0031,PAT0239,Cardiology,Cardiac Ward,2025-03-11,2025-03-15,Emergency,Male,15,32,Discharged
+ADM0032,PAT0364,Oncology,Oncology Ward,2025-03-11,2025-03-14,Emergency,Male,2,24,Discharged
+ADM0033,PAT0100,Pediatrics,Children Ward,2024-12-03,2024-12-06,Elective,Female,11,28,Discharged
+ADM0034,PAT0228,Orthopedics,Ortho Ward,2024-09-30,2024-10-03,Emergency,Male,23,40,Discharged
+ADM0035,PAT0046,Pediatrics,Children Ward,2025-12-01,2025-12-02,Elective,Female,84,28,Discharged
+ADM0036,PAT0196,Oncology,Oncology Ward,2024-04-15,2024-04-20,Emergency,Female,11,24,Discharged
+ADM0037,PAT0023,Neurology,Neuro Ward,2025-08-29,2025-09-03,Emergency,Male,67,26,Discharged
+ADM0038,PAT0098,Pediatrics,Children Ward,2025-09-30,2025-10-05,Elective,Female,23,28,Discharged
+ADM0039,PAT0161,Cardiology,Cardiac Ward,2024-01-06,2024-01-10,Emergency,Male,63,32,Discharged
+ADM0040,PAT0249,Pediatrics,Children Ward,2024-03-13,2024-03-18,Elective,Male,71,28,Discharged
+ADM0041,PAT0230,Cardiology,Cardiac Ward,2025-08-26,2025-08-30,Emergency,Male,23,32,Discharged
+ADM0042,PAT0146,Cardiology,Cardiac Ward,2024-07-13,2024-07-14,Emergency,Female,34,32,Discharged
+ADM0043,PAT0295,Orthopedics,Ortho Ward,2024-05-13,2024-05-16,Elective,Female,42,40,Discharged
+ADM0044,PAT0329,Pediatrics,Children Ward,2025-01-25,2025-01-30,Emergency,Male,57,28,Discharged
+ADM0045,PAT0299,Neurology,Neuro Ward,2025-03-12,2025-03-15,Elective,Female,48,26,Discharged
+ADM0046,PAT0191,Cardiology,Cardiac Ward,2025-11-14,2025-11-15,Elective,Male,71,32,Discharged
+ADM0047,PAT0254,Neurology,Neuro Ward,2025-06-10,2025-06-12,Elective,Male,43,26,Discharged
+ADM0048,PAT0102,General Medicine,Medical Ward,2024-12-06,2024-12-10,Referral,Female,54,55,Discharged
+ADM0049,PAT0038,Cardiology,Cardiac Ward,2025-06-10,2025-06-15,Elective,Female,67,32,Discharged
+ADM0050,PAT0135,Pediatrics,Children Ward,2025-10-17,2025-10-21,Emergency,Male,15,28,Discharged
+ADM0051,PAT0165,Orthopedics,Ortho Ward,2025-06-22,2025-07-02,Elective,Female,13,40,Discharged
+ADM0052,PAT0117,Oncology,Oncology Ward,2024-10-01,2024-10-08,Elective,Female,77,24,Discharged
+ADM0053,PAT0295,General Medicine,Medical Ward,2024-01-24,2024-01-28,Emergency,Female,29,55,Discharged
+ADM0054,PAT0168,Orthopedics,Ortho Ward,2024-11-18,2024-11-23,Referral,Female,90,40,Discharged
+ADM0055,PAT0046,Pediatrics,Children Ward,2024-02-01,2024-02-05,Emergency,Female,41,28,Discharged
+ADM0056,PAT0391,Pediatrics,Children Ward,2024-04-14,2024-04-21,Emergency,Female,4,28,Discharged
+ADM0057,PAT0344,General Medicine,Medical Ward,2025-12-16,,Elective,Male,11,55,Admitted
+ADM0058,PAT0049,General Medicine,Medical Ward,2025-07-17,2025-07-26,Elective,Male,12,55,Discharged
+ADM0059,PAT0366,General Medicine,Medical Ward,2024-03-03,2024-03-05,Emergency,Male,48,55,Discharged
+ADM0060,PAT0095,General Medicine,Medical Ward,2025-12-16,,Elective,Female,80,55,Admitted
+ADM0061,PAT0079,Cardiology,Cardiac Ward,2025-07-16,2025-07-17,Elective,Male,41,32,Discharged
+ADM0062,PAT0111,Oncology,Oncology Ward,2024-04-15,2024-04-18,Referral,Female,59,24,Discharged
+ADM0063,PAT0174,General Medicine,Medical Ward,2025-05-19,2025-06-01,Emergency,Female,56,55,Discharged
+ADM0064,PAT0361,General Medicine,Medical Ward,2024-11-08,2024-11-12,Elective,Female,20,55,Discharged
+ADM0065,PAT0180,Cardiology,Cardiac Ward,2024-08-06,2024-08-19,Elective,Male,50,32,Discharged
+ADM0066,PAT0085,General Medicine,Medical Ward,2025-04-18,2025-04-24,Elective,Female,39,55,Discharged
+ADM0067,PAT0317,General Medicine,Medical Ward,2025-08-13,2025-08-17,Elective,Male,23,55,Discharged
+ADM0068,PAT0034,Pediatrics,Children Ward,2024-08-17,,Emergency,Female,26,28,Admitted
+ADM0069,PAT0319,Orthopedics,Ortho Ward,2024-02-18,2024-02-21,Emergency,Female,22,40,Discharged
+ADM0070,PAT0331,Cardiology,Cardiac Ward,2025-03-14,2025-03-30,Elective,Female,62,32,Discharged
+ADM0071,PAT0005,General Medicine,Medical Ward,2024-08-31,2024-09-06,Emergency,Male,83,55,Discharged
+ADM0072,PAT0216,General Medicine,Medical Ward,2025-12-23,2025-12-24,Emergency,Female,41,55,Discharged
+ADM0073,PAT0187,General Medicine,Medical Ward,2024-01-31,2024-02-10,Referral,Female,57,55,Discharged
+ADM0074,PAT0006,Orthopedics,Ortho Ward,2024-06-18,2024-06-20,Emergency,Male,8,40,Discharged
+ADM0075,PAT0279,General Medicine,Medical Ward,2025-02-10,,Emergency,Male,80,55,Admitted
+ADM0076,PAT0159,Pediatrics,Children Ward,2024-09-04,2024-09-10,Referral,Male,46,28,Discharged
+ADM0077,PAT0147,Pediatrics,Children Ward,2024-10-07,2024-10-08,Elective,Female,1,28,Discharged
+ADM0078,PAT0181,Neurology,Neuro Ward,2024-09-04,2024-09-07,Elective,Female,28,26,Discharged
+ADM0079,PAT0302,Neurology,Neuro Ward,2024-05-04,2024-05-08,Elective,Male,59,26,Discharged
+ADM0080,PAT0032,General Medicine,Medical Ward,2025-10-21,2025-10-22,Elective,Female,11,55,Discharged
+ADM0081,PAT0281,General Medicine,Medical Ward,2025-12-02,2025-12-06,Emergency,Female,27,55,Discharged
+ADM0082,PAT0140,Pediatrics,Children Ward,2024-01-30,2024-02-01,Emergency,Male,89,28,Discharged
+ADM0083,PAT0239,Cardiology,Cardiac Ward,2024-06-11,2024-06-13,Emergency,Female,86,32,Discharged
+ADM0084,PAT0004,Cardiology,Cardiac Ward,2024-02-05,2024-02-09,Elective,Male,78,32,Discharged
+ADM0085,PAT0101,Cardiology,Cardiac Ward,2025-10-24,,Elective,Male,48,32,Admitted
+ADM0086,PAT0179,Orthopedics,Ortho Ward,2024-01-22,2024-01-24,Emergency,Male,77,40,Discharged
+ADM0087,PAT0254,Orthopedics,Ortho Ward,2025-06-02,2025-06-05,Emergency,Female,61,40,Discharged
+ADM0088,PAT0333,General Medicine,Medical Ward,2024-09-06,2024-09-12,Emergency,Male,37,55,Discharged
+ADM0089,PAT0301,Oncology,Oncology Ward,2025-09-16,2025-09-17,Elective,Female,10,24,Discharged
+ADM0090,PAT0414,Cardiology,Cardiac Ward,2024-09-23,2024-09-29,Emergency,Female,58,32,Discharged
+ADM0091,PAT0323,Oncology,Oncology Ward,2025-12-03,2025-12-04,Emergency,Female,81,24,Discharged
+ADM0092,PAT0011,General Medicine,Medical Ward,2025-10-25,2025-10-26,Emergency,Female,27,55,Discharged
+ADM0093,PAT0376,Cardiology,Cardiac Ward,2024-09-10,2024-09-15,Elective,Female,78,32,Discharged
+ADM0094,PAT0115,Oncology,Oncology Ward,2024-12-13,2024-12-15,Emergency,Male,71,24,Discharged
+ADM0095,PAT0281,Cardiology,Cardiac Ward,2024-11-07,2024-11-09,Emergency,Male,67,32,Discharged
+ADM0096,PAT0114,Cardiology,Cardiac Ward,2024-03-16,2024-03-17,Emergency,Female,47,32,Discharged
+ADM0097,PAT0165,Cardiology,Cardiac Ward,2025-04-08,2025-04-16,Emergency,Female,21,32,Discharged
+ADM0098,PAT0048,Cardiology,Cardiac Ward,2024-10-31,,Elective,Female,46,32,Admitted
+ADM0099,PAT0335,Orthopedics,Ortho Ward,2025-02-06,2025-02-07,Emergency,Female,78,40,Discharged
+ADM0100,PAT0213,Neurology,Neuro Ward,2025-05-13,,Elective,Female,42,26,Admitted
+ADM0101,PAT0060,Cardiology,Cardiac Ward,2024-08-20,2024-08-25,Emergency,Female,64,32,Discharged
+ADM0102,PAT0212,Neurology,Neuro Ward,2025-03-28,2025-04-05,Referral,Male,1,26,Discharged
+ADM0103,PAT0332,Neurology,Neuro Ward,2025-10-16,2025-10-17,Elective,Male,82,26,Discharged
+ADM0104,PAT0049,Orthopedics,Ortho Ward,2025-12-19,2025-12-20,Emergency,Female,55,40,Discharged
+ADM0105,PAT0034,Orthopedics,Ortho Ward,2025-08-23,,Emergency,Male,77,40,Admitted
+ADM0106,PAT0102,General Medicine,Medical Ward,2025-05-31,2025-06-09,Emergency,Male,12,55,Discharged
+ADM0107,PAT0218,Neurology,Neuro Ward,2025-08-02,,Referral,Male,35,26,Admitted
+ADM0108,PAT0079,Oncology,Oncology Ward,2024-04-02,2024-04-06,Emergency,Male,25,24,Discharged
+ADM0109,PAT0285,Orthopedics,Ortho Ward,2024-09-07,2024-09-08,Emergency,Male,76,40,Discharged
+ADM0110,PAT0229,General Medicine,Medical Ward,2024-07-04,2024-07-05,Elective,Male,66,55,Discharged
+ADM0111,PAT0180,Oncology,Oncology Ward,2024-04-19,2024-04-23,Elective,Female,85,24,Discharged
+ADM0112,PAT0155,Oncology,Oncology Ward,2024-03-09,2024-03-12,Emergency,Female,87,24,Discharged
+ADM0113,PAT0392,Pediatrics,Children Ward,2025-12-18,2025-12-19,Referral,Female,38,28,Discharged
+ADM0114,PAT0301,General Medicine,Medical Ward,2025-01-12,2025-01-22,Elective,Female,78,55,Discharged
+ADM0115,PAT0320,Neurology,Neuro Ward,2024-11-10,2024-11-13,Elective,Male,57,26,Discharged
+ADM0116,PAT0005,Orthopedics,Ortho Ward,2024-10-15,2024-11-06,Referral,Female,55,40,Discharged
+ADM0117,PAT0162,Neurology,Neuro Ward,2024-09-03,2024-09-08,Elective,Female,3,26,Discharged
+ADM0118,PAT0148,Neurology,Neuro Ward,2025-11-28,2025-11-29,Emergency,Female,26,26,Discharged
+ADM0119,PAT0201,General Medicine,Medical Ward,2024-02-11,2024-02-14,Referral,Male,61,55,Discharged
+ADM0120,PAT0130,Cardiology,Cardiac Ward,2024-12-27,2024-12-31,Referral,Other,79,32,Discharged
+ADM0121,PAT0409,Oncology,Oncology Ward,2024-09-16,2024-09-17,Elective,Female,74,24,Discharged
+ADM0122,PAT0195,General Medicine,Medical Ward,2025-09-09,2025-09-11,Referral,Male,15,55,Discharged
+ADM0123,PAT0127,General Medicine,Medical Ward,2025-06-24,2025-06-25,Elective,Female,55,55,Discharged
+ADM0124,PAT0077,Cardiology,Cardiac Ward,2025-11-18,2025-11-21,Emergency,Female,77,32,Discharged
+ADM0125,PAT0106,Orthopedics,Ortho Ward,2024-05-15,2024-05-22,Emergency,Male,65,40,Discharged
+ADM0126,PAT0002,Neurology,Neuro Ward,2024-06-30,2024-07-03,Elective,Male,70,26,Discharged
+ADM0127,PAT0231,General Medicine,Medical Ward,2024-10-14,2024-10-17,Referral,Male,76,55,Discharged
+ADM0128,PAT0376,Neurology,Neuro Ward,2025-11-26,2025-12-02,Emergency,Male,3,26,Discharged
+ADM0129,PAT0261,Orthopedics,Ortho Ward,2025-10-30,2025-11-07,Emergency,Other,13,40,Discharged
+ADM0130,PAT0293,General Medicine,Medical Ward,2025-08-20,2025-08-21,Emergency,Female,31,55,Discharged
+ADM0131,PAT0268,Pediatrics,Children Ward,2025-04-25,2025-04-29,Referral,Female,26,28,Discharged
+ADM0132,PAT0171,Cardiology,Cardiac Ward,2025-04-11,,Emergency,Female,42,32,Admitted
+ADM0133,PAT0169,General Medicine,Medical Ward,2024-12-28,2025-01-03,Elective,Male,60,55,Discharged
+ADM0134,PAT0039,Orthopedics,Ortho Ward,2025-03-13,2025-03-18,Elective,Female,62,40,Discharged
+ADM0135,PAT0383,Orthopedics,Ortho Ward,2024-07-30,2024-08-02,Referral,Female,67,40,Discharged
+ADM0136,PAT0312,Orthopedics,Ortho Ward,2025-06-23,2025-06-28,Emergency,Male,82,40,Discharged
+ADM0137,PAT0176,Orthopedics,Ortho Ward,2025-05-23,2025-05-29,Elective,Male,66,40,Discharged
+ADM0138,PAT0404,Cardiology,Cardiac Ward,2025-04-28,2025-04-29,Emergency,Male,78,32,Discharged
+ADM0139,PAT0119,Cardiology,Cardiac Ward,2025-09-27,2025-09-30,Referral,Female,87,32,Discharged
+ADM0140,PAT0133,General Medicine,Medical Ward,2025-01-30,2025-02-02,Emergency,Male,57,55,Discharged
+ADM0141,PAT0295,Orthopedics,Ortho Ward,2024-11-17,2024-11-22,Elective,Female,16,40,Discharged
+ADM0142,PAT0190,Pediatrics,Children Ward,2025-11-14,2025-11-15,Emergency,Female,57,28,Discharged
+ADM0143,PAT0397,Oncology,Oncology Ward,2025-11-27,2025-11-28,Elective,Male,10,24,Discharged
+ADM0144,PAT0132,Orthopedics,Ortho Ward,2024-12-16,2024-12-26,Elective,Female,24,40,Discharged
+ADM0145,PAT0351,Neurology,Neuro Ward,2025-04-24,,Emergency,Male,13,26,Admitted
+ADM0146,PAT0194,Cardiology,Cardiac Ward,2025-09-04,2025-09-07,Emergency,Female,90,32,Discharged
+ADM0147,PAT0266,Orthopedics,Ortho Ward,2024-10-19,,Emergency,Male,23,40,Admitted
+ADM0148,PAT0247,Oncology,Oncology Ward,2024-07-16,2024-07-18,Elective,Male,16,24,Discharged
+ADM0149,PAT0295,General Medicine,Medical Ward,2024-08-03,2024-08-07,Elective,Female,62,55,Discharged
+ADM0150,PAT0091,Oncology,Oncology Ward,2025-06-15,2025-06-24,Elective,Female,5,24,Discharged
+ADM0151,PAT0357,Pediatrics,Children Ward,2025-05-12,2025-05-14,Elective,Male,16,28,Discharged
+ADM0152,PAT0140,Oncology,Oncology Ward,2024-12-24,2024-12-28,Elective,Female,14,24,Discharged
+ADM0153,PAT0001,Cardiology,Cardiac Ward,2024-06-14,,Elective,Male,31,32,Admitted
+ADM0154,PAT0196,Cardiology,Cardiac Ward,2024-05-02,2024-05-03,Emergency,Female,74,32,Discharged
+ADM0155,PAT0111,General Medicine,Medical Ward,2025-03-04,2025-03-08,Elective,Female,38,55,Discharged
+ADM0156,PAT0145,Neurology,Neuro Ward,2024-06-09,2024-06-13,Emergency,Male,16,26,Discharged
+ADM0157,PAT0425,Orthopedics,Ortho Ward,2025-05-25,2025-05-29,Emergency,Male,86,40,Discharged
+ADM0158,PAT0407,Pediatrics,Children Ward,2025-12-13,2025-12-14,Elective,Male,27,28,Discharged
+ADM0159,PAT0356,General Medicine,Medical Ward,2024-10-07,,Elective,Male,56,55,Admitted
+ADM0160,PAT0068,Orthopedics,Ortho Ward,2024-07-08,2024-07-11,Emergency,Male,35,40,Discharged
+ADM0161,PAT0242,Orthopedics,Ortho Ward,2024-11-24,,Emergency,Male,70,40,Admitted
+ADM0162,PAT0361,Neurology,Neuro Ward,2025-04-16,2025-04-19,Emergency,Female,85,26,Discharged
+ADM0163,PAT0084,General Medicine,Medical Ward,2024-12-04,2024-12-05,Emergency,Female,47,55,Discharged
+ADM0164,PAT0105,Cardiology,Cardiac Ward,2024-05-08,2024-05-10,Emergency,Female,5,32,Discharged
+ADM0165,PAT0089,General Medicine,Medical Ward,2024-11-01,2024-11-04,Emergency,Female,42,55,Discharged
+ADM0166,PAT0297,Cardiology,Cardiac Ward,2025-03-28,2025-04-06,Referral,Female,48,32,Discharged
+ADM0167,PAT0139,Orthopedics,Ortho Ward,2024-02-15,2024-02-17,Emergency,Male,30,40,Discharged
+ADM0168,PAT0341,General Medicine,Medical Ward,2024-12-30,2024-12-31,Emergency,Female,53,55,Discharged
+ADM0169,PAT0045,Neurology,Neuro Ward,2025-12-17,2025-12-26,Emergency,Female,73,26,Discharged
+ADM0170,PAT0117,Oncology,Oncology Ward,2025-04-07,2025-04-08,Elective,Female,41,24,Discharged
+ADM0171,PAT0238,General Medicine,Medical Ward,2024-09-12,2024-09-14,Emergency,Female,46,55,Discharged
+ADM0172,PAT0229,Orthopedics,Ortho Ward,2025-06-11,2025-06-17,Elective,Male,24,40,Discharged
+ADM0173,PAT0287,General Medicine,Medical Ward,2024-03-17,2024-03-27,Referral,Male,89,55,Discharged
+ADM0174,PAT0144,Cardiology,Cardiac Ward,2024-01-04,,Referral,Male,67,32,Admitted
+ADM0175,PAT0003,Orthopedics,Ortho Ward,2024-11-26,2024-11-30,Emergency,Male,6,40,Discharged
+ADM0176,PAT0104,Neurology,Neuro Ward,2024-07-16,2024-07-19,Referral,Male,87,26,Discharged
+ADM0177,PAT0255,Neurology,Neuro Ward,2025-11-10,2025-11-14,Elective,Male,23,26,Discharged
+ADM0178,PAT0055,Oncology,Oncology Ward,2025-02-16,2025-02-17,Emergency,Male,38,24,Discharged
+ADM0179,PAT0123,Pediatrics,Children Ward,2024-02-20,,Elective,Female,40,28,Admitted
+ADM0180,PAT0059,Neurology,Neuro Ward,2025-05-18,2025-05-20,Elective,Male,4,26,Discharged
+ADM0181,PAT0060,Neurology,Neuro Ward,2024-11-22,2024-11-28,Referral,Female,21,26,Discharged
+ADM0182,PAT0380,Oncology,Oncology Ward,2025-08-13,2025-08-18,Elective,Female,58,24,Discharged
+ADM0183,PAT0230,Cardiology,Cardiac Ward,2024-05-29,,Elective,Female,47,32,Admitted
+ADM0184,PAT0122,Cardiology,Cardiac Ward,2025-10-21,2025-10-27,Elective,Female,6,32,Discharged
+ADM0185,PAT0393,General Medicine,Medical Ward,2024-02-20,2024-02-22,Emergency,Male,26,55,Discharged
+ADM0186,PAT0290,Neurology,Neuro Ward,2024-08-14,2024-08-19,Elective,Male,79,26,Discharged
+ADM0187,PAT0362,Oncology,Oncology Ward,2025-03-27,2025-03-28,Elective,Male,87,24,Discharged
+ADM0188,PAT0371,Oncology,Oncology Ward,2025-10-18,2025-10-27,Emergency,Female,35,24,Discharged
+ADM0189,PAT0034,Cardiology,Cardiac Ward,2025-06-12,2025-06-17,Elective,Female,29,32,Discharged
+ADM0190,PAT0285,Neurology,Neuro Ward,2024-04-24,2024-05-06,Referral,Female,85,26,Discharged
+ADM0191,PAT0066,Cardiology,Cardiac Ward,2024-09-16,2024-09-18,Referral,Male,60,32,Discharged
+ADM0192,PAT0269,Neurology,Neuro Ward,2025-04-01,2025-04-03,Emergency,Female,86,26,Discharged
+ADM0193,PAT0188,Neurology,Neuro Ward,2024-10-24,2024-10-31,Elective,Female,56,26,Discharged
+ADM0194,PAT0330,General Medicine,Medical Ward,2024-08-22,2024-08-23,Emergency,Male,65,55,Discharged
+ADM0195,PAT0047,Neurology,Neuro Ward,2025-08-23,2025-08-24,Elective,Other,9,26,Discharged
+ADM0196,PAT0104,Orthopedics,Ortho Ward,2024-12-20,2024-12-22,Elective,Female,21,40,Discharged
+ADM0197,PAT0202,Oncology,Oncology Ward,2024-01-13,,Elective,Male,68,24,Admitted
+ADM0198,PAT0130,Orthopedics,Ortho Ward,2025-07-24,2025-07-27,Elective,Male,32,40,Discharged
+ADM0199,PAT0160,Oncology,Oncology Ward,2025-05-29,2025-06-03,Elective,Female,48,24,Discharged
+ADM0200,PAT0049,General Medicine,Medical Ward,2024-06-06,2024-06-10,Referral,Female,68,55,Discharged
+ADM0201,PAT0411,Cardiology,Cardiac Ward,2024-03-13,2024-03-16,Elective,Male,66,32,Discharged
+ADM0202,PAT0345,General Medicine,Medical Ward,2025-07-09,2025-07-11,Emergency,Female,14,55,Discharged
+ADM0203,PAT0237,Cardiology,Cardiac Ward,2025-05-31,2025-06-01,Elective,Male,10,32,Discharged
+ADM0204,PAT0078,Orthopedics,Ortho Ward,2025-08-18,2025-08-20,Elective,Female,16,40,Discharged
+ADM0205,PAT0323,Neurology,Neuro Ward,2025-10-26,2025-11-08,Elective,Female,78,26,Discharged
+ADM0206,PAT0270,Neurology,Neuro Ward,2024-09-26,2024-09-30,Referral,Other,58,26,Discharged
+ADM0207,PAT0382,General Medicine,Medical Ward,2024-11-17,2024-11-20,Emergency,Female,53,55,Discharged
+ADM0208,PAT0276,General Medicine,Medical Ward,2024-12-14,2024-12-20,Emergency,Female,76,55,Discharged
+ADM0209,PAT0364,Pediatrics,Children Ward,2024-02-20,2024-02-21,Emergency,Female,68,28,Discharged
+ADM0210,PAT0264,General Medicine,Medical Ward,2024-07-14,2024-07-17,Emergency,Female,27,55,Discharged
+ADM0211,PAT0408,Cardiology,Cardiac Ward,2025-04-04,2025-04-07,Emergency,Female,21,32,Discharged
+ADM0212,PAT0429,Neurology,Neuro Ward,2025-08-15,2025-08-18,Emergency,Female,74,26,Discharged
+ADM0213,PAT0114,Oncology,Oncology Ward,2025-02-14,2025-02-20,Elective,Male,53,24,Discharged
+ADM0214,PAT0156,Pediatrics,Children Ward,2024-10-03,2024-10-04,Emergency,Female,90,28,Discharged
+ADM0215,PAT0348,General Medicine,Medical Ward,2025-06-16,2025-06-18,Emergency,Female,16,55,Discharged
+ADM0216,PAT0317,Orthopedics,Ortho Ward,2024-05-22,2024-05-23,Referral,Female,63,40,Discharged
+ADM0217,PAT0397,Orthopedics,Ortho Ward,2024-06-26,2024-07-06,Emergency,Female,12,40,Discharged
+ADM0218,PAT0091,Neurology,Neuro Ward,2024-05-26,2024-06-04,Elective,Female,82,26,Discharged
+ADM0219,PAT0110,Neurology,Neuro Ward,2024-03-27,2024-03-31,Emergency,Male,57,26,Discharged
+ADM0220,PAT0069,Cardiology,Cardiac Ward,2024-10-18,2024-10-24,Referral,Male,19,32,Discharged
+ADM0221,PAT0098,Pediatrics,Children Ward,2024-02-22,2024-02-27,Elective,Male,55,28,Discharged
+ADM0222,PAT0025,Pediatrics,Children Ward,2024-04-03,2024-04-11,Elective,Male,79,28,Discharged
+ADM0223,PAT0322,Pediatrics,Children Ward,2024-04-27,2024-04-29,Elective,Male,46,28,Discharged
+ADM0224,PAT0333,Orthopedics,Ortho Ward,2025-03-01,2025-03-03,Elective,Male,67,40,Discharged
+ADM0225,PAT0342,Neurology,Neuro Ward,2024-09-02,2024-09-03,Referral,Female,32,26,Discharged
+ADM0226,PAT0265,Orthopedics,Ortho Ward,2025-04-10,2025-04-18,Emergency,Male,79,40,Discharged
+ADM0227,PAT0421,Orthopedics,Ortho Ward,2025-03-21,2025-03-25,Emergency,Male,27,40,Discharged
+ADM0228,PAT0138,Pediatrics,Children Ward,2025-04-25,2025-04-28,Elective,Female,51,28,Discharged
+ADM0229,PAT0372,Orthopedics,Ortho Ward,2025-08-20,2025-08-24,Emergency,Male,49,40,Discharged
+ADM0230,PAT0176,Pediatrics,Children Ward,2024-07-07,2024-07-09,Emergency,Female,71,28,Discharged
+ADM0231,PAT0412,Cardiology,Cardiac Ward,2024-09-05,2024-09-07,Elective,Female,12,32,Discharged
+ADM0232,PAT0025,General Medicine,Medical Ward,2024-11-24,2024-12-02,Elective,Female,32,55,Discharged
+ADM0233,PAT0388,Oncology,Oncology Ward,2024-05-03,2024-05-05,Emergency,Female,17,24,Discharged
+ADM0234,PAT0227,Cardiology,Cardiac Ward,2024-03-28,2024-04-10,Elective,Male,75,32,Discharged
+ADM0235,PAT0379,General Medicine,Medical Ward,2024-10-25,2024-10-29,Elective,Female,16,55,Discharged
+ADM0236,PAT0324,Neurology,Neuro Ward,2024-12-07,2024-12-09,Elective,Female,23,26,Discharged
+ADM0237,PAT0368,General Medicine,Medical Ward,2025-04-16,2025-04-18,Emergency,Male,59,55,Discharged
+ADM0238,PAT0123,Orthopedics,Ortho Ward,2025-10-26,2025-10-28,Elective,Male,56,40,Discharged
+ADM0239,PAT0298,Cardiology,Cardiac Ward,2024-08-27,2024-08-29,Elective,Female,40,32,Discharged
+ADM0240,PAT0363,Neurology,Neuro Ward,2024-03-04,2024-03-05,Elective,Male,75,26,Discharged
+ADM0241,PAT0215,Orthopedics,Ortho Ward,2025-01-29,2025-02-06,Elective,Male,90,40,Discharged
+ADM0242,PAT0144,Cardiology,Cardiac Ward,2025-06-22,2025-06-26,Elective,Male,45,32,Discharged
+ADM0243,PAT0078,Orthopedics,Ortho Ward,2025-03-05,,Elective,Male,49,40,Admitted
+ADM0244,PAT0415,Cardiology,Cardiac Ward,2025-06-19,2025-06-22,Elective,Female,16,32,Discharged
+ADM0245,PAT0177,General Medicine,Medical Ward,2024-08-12,2024-08-16,Elective,Male,45,55,Discharged
+ADM0246,PAT0293,Oncology,Oncology Ward,2025-09-12,2025-09-13,Elective,Other,24,24,Discharged
+ADM0247,PAT0226,Oncology,Oncology Ward,2024-03-20,2024-03-23,Emergency,Male,61,24,Discharged
+ADM0248,PAT0395,Orthopedics,Ortho Ward,2025-08-30,2025-09-06,Elective,Female,82,40,Discharged
+ADM0249,PAT0235,Orthopedics,Ortho Ward,2025-04-09,2025-04-15,Emergency,Male,73,40,Discharged
+ADM0250,PAT0423,Orthopedics,Ortho Ward,2024-08-31,2024-09-04,Emergency,Male,41,40,Discharged
+ADM0251,PAT0010,General Medicine,Medical Ward,2024-05-09,2024-05-15,Emergency,Female,1,55,Discharged
+ADM0252,PAT0223,General Medicine,Medical Ward,2024-02-10,2024-02-13,Elective,Female,55,55,Discharged
+ADM0253,PAT0345,Cardiology,Cardiac Ward,2024-11-25,2024-11-30,Referral,Male,62,32,Discharged
+ADM0254,PAT0412,Neurology,Neuro Ward,2024-04-19,2024-04-21,Elective,Female,86,26,Discharged
+ADM0255,PAT0155,Orthopedics,Ortho Ward,2025-07-17,2025-07-18,Elective,Female,30,40,Discharged
+ADM0256,PAT0096,General Medicine,Medical Ward,2024-11-16,2024-11-17,Emergency,Female,65,55,Discharged
+ADM0257,PAT0106,General Medicine,Medical Ward,2025-05-22,2025-05-25,Emergency,Female,13,55,Discharged
+ADM0258,PAT0131,Oncology,Oncology Ward,2025-08-24,,Referral,Female,84,24,Admitted
+ADM0259,PAT0417,Pediatrics,Children Ward,2025-06-06,2025-06-11,Emergency,Male,6,28,Discharged
+ADM0260,PAT0285,General Medicine,Medical Ward,2025-03-24,2025-03-26,Emergency,Male,67,55,Discharged
+ADM0261,PAT0203,Pediatrics,Children Ward,2025-01-17,2025-01-20,Elective,Female,88,28,Discharged
+ADM0262,PAT0043,Neurology,Neuro Ward,2024-05-07,2024-05-10,Referral,Female,20,26,Discharged
+ADM0263,PAT0104,Pediatrics,Children Ward,2025-07-27,2025-07-29,Elective,Other,49,28,Discharged
+ADM0264,PAT0179,Cardiology,Cardiac Ward,2024-04-19,2024-04-21,Elective,Female,43,32,Discharged
+ADM0265,PAT0363,Orthopedics,Ortho Ward,2024-01-19,2024-01-23,Referral,Male,18,40,Discharged
+ADM0266,PAT0081,Oncology,Oncology Ward,2024-03-25,2024-03-27,Emergency,Female,62,24,Discharged
+ADM0267,PAT0190,Cardiology,Cardiac Ward,2024-06-02,2024-06-08,Emergency,Male,28,32,Discharged
+ADM0268,PAT0145,General Medicine,Medical Ward,2024-09-29,2024-09-30,Emergency,Male,42,55,Discharged
+ADM0269,PAT0228,Orthopedics,Ortho Ward,2025-09-10,2025-09-12,Emergency,Female,67,40,Discharged
+ADM0270,PAT0107,Pediatrics,Children Ward,2024-03-14,2024-03-19,Emergency,Male,69,28,Discharged
+ADM0271,PAT0399,General Medicine,Medical Ward,2024-07-15,2024-07-30,Elective,Female,72,55,Discharged
+ADM0272,PAT0220,Oncology,Oncology Ward,2024-09-02,2024-09-05,Elective,Male,30,24,Discharged
+ADM0273,PAT0057,Orthopedics,Ortho Ward,2024-01-14,2024-01-18,Elective,Male,66,40,Discharged
+ADM0274,PAT0071,Oncology,Oncology Ward,2025-01-01,2025-01-05,Emergency,Male,41,24,Discharged
+ADM0275,PAT0228,Orthopedics,Ortho Ward,2024-08-28,2024-09-06,Emergency,Female,51,40,Discharged
+ADM0276,PAT0218,General Medicine,Medical Ward,2024-05-26,2024-06-02,Emergency,Male,32,55,Discharged
+ADM0277,PAT0155,Orthopedics,Ortho Ward,2025-04-21,2025-04-22,Referral,Female,67,40,Discharged
+ADM0278,PAT0148,General Medicine,Medical Ward,2024-01-29,2024-02-06,Elective,Male,12,55,Discharged
+ADM0279,PAT0305,General Medicine,Medical Ward,2024-04-20,2024-05-01,Elective,Female,41,55,Discharged
+ADM0280,PAT0406,Cardiology,Cardiac Ward,2025-03-23,,Emergency,Female,10,32,Admitted
+ADM0281,PAT0120,Cardiology,Cardiac Ward,2024-09-14,2024-09-15,Emergency,Female,30,32,Discharged
+ADM0282,PAT0151,Cardiology,Cardiac Ward,2024-03-06,2024-03-07,Elective,Male,84,32,Discharged
+ADM0283,PAT0333,Orthopedics,Ortho Ward,2024-01-25,2024-01-29,Elective,Male,65,40,Discharged
+ADM0284,PAT0192,Orthopedics,Ortho Ward,2025-08-11,2025-08-13,Emergency,Male,70,40,Discharged
+ADM0285,PAT0331,Cardiology,Cardiac Ward,2025-05-03,2025-05-05,Emergency,Female,89,32,Discharged
+ADM0286,PAT0365,Cardiology,Cardiac Ward,2024-10-29,2024-11-05,Referral,Female,39,32,Discharged
+ADM0287,PAT0183,Oncology,Oncology Ward,2025-10-31,2025-11-06,Emergency,Male,5,24,Discharged
+ADM0288,PAT0415,Orthopedics,Ortho Ward,2024-04-20,2024-04-22,Referral,Male,24,40,Discharged
+ADM0289,PAT0360,Oncology,Oncology Ward,2025-02-26,2025-03-01,Elective,Male,29,24,Discharged
+ADM0290,PAT0112,Oncology,Oncology Ward,2024-07-11,2024-07-29,Elective,Male,6,24,Discharged
+ADM0291,PAT0220,Cardiology,Cardiac Ward,2025-01-06,2025-01-09,Referral,Male,24,32,Discharged
+ADM0292,PAT0203,Orthopedics,Ortho Ward,2024-05-15,2024-05-17,Emergency,Other,15,40,Discharged
+ADM0293,PAT0375,Orthopedics,Ortho Ward,2024-08-17,2024-08-23,Emergency,Male,59,40,Discharged
+ADM0294,PAT0133,Orthopedics,Ortho Ward,2025-11-22,2025-11-24,Referral,Female,18,40,Discharged
+ADM0295,PAT0029,General Medicine,Medical Ward,2025-03-23,2025-03-29,Elective,Female,72,55,Discharged
+ADM0296,PAT0403,General Medicine,Medical Ward,2025-11-24,2025-11-28,Elective,Female,34,55,Discharged
+ADM0297,PAT0159,Cardiology,Cardiac Ward,2024-12-08,2024-12-12,Emergency,Male,30,32,Discharged
+ADM0298,PAT0125,Orthopedics,Ortho Ward,2024-10-10,2024-10-12,Referral,Male,53,40,Discharged
+ADM0299,PAT0341,Oncology,Oncology Ward,2025-10-27,2025-11-02,Referral,Female,2,24,Discharged
+ADM0300,PAT0035,General Medicine,Medical Ward,2024-03-08,2024-03-12,Referral,Male,66,55,Discharged
+ADM0301,PAT0324,General Medicine,Medical Ward,2024-11-21,,Elective,Female,15,55,Admitted
+ADM0302,PAT0303,General Medicine,Medical Ward,2025-09-20,2025-09-25,Emergency,Female,64,55,Discharged
+ADM0303,PAT0328,Oncology,Oncology Ward,2025-06-03,2025-06-04,Elective,Male,20,24,Discharged
+ADM0304,PAT0386,Orthopedics,Ortho Ward,2024-08-12,,Elective,Male,1,40,Admitted
+ADM0305,PAT0203,General Medicine,Medical Ward,2024-06-02,2024-06-03,Elective,Female,27,55,Discharged
+ADM0306,PAT0002,Oncology,Oncology Ward,2025-03-12,2025-03-13,Emergency,Female,17,24,Discharged
+ADM0307,PAT0328,Neurology,Neuro Ward,2024-03-14,2024-03-19,Emergency,Female,36,26,Discharged
+ADM0308,PAT0357,Neurology,Neuro Ward,2025-12-20,2026-01-01,Emergency,Male,53,26,Discharged
+ADM0309,PAT0184,Cardiology,Cardiac Ward,2025-06-21,2025-06-26,Elective,Female,30,32,Discharged
+ADM0310,PAT0001,Cardiology,Cardiac Ward,2024-05-04,2024-05-12,Referral,Male,6,32,Discharged
+ADM0311,PAT0011,Cardiology,Cardiac Ward,2024-08-07,2024-08-09,Elective,Female,26,32,Discharged
+ADM0312,PAT0246,General Medicine,Medical Ward,2025-08-03,2025-08-07,Emergency,Female,75,55,Discharged
+ADM0313,PAT0286,Oncology,Oncology Ward,2024-03-22,2024-03-27,Emergency,Male,24,24,Discharged
+ADM0314,PAT0018,Orthopedics,Ortho Ward,2024-12-03,2024-12-11,Referral,Male,14,40,Discharged
+ADM0315,PAT0298,Cardiology,Cardiac Ward,2024-11-25,2024-11-26,Emergency,Female,27,32,Discharged
+ADM0316,PAT0365,Oncology,Oncology Ward,2025-07-10,2025-07-17,Elective,Female,54,24,Discharged
+ADM0317,PAT0256,Cardiology,Cardiac Ward,2024-08-11,2024-08-12,Emergency,Male,56,32,Discharged
+ADM0318,PAT0088,Pediatrics,Children Ward,2025-03-11,2025-03-14,Elective,Female,23,28,Discharged
+ADM0319,PAT0400,Orthopedics,Ortho Ward,2025-01-24,2025-02-03,Elective,Male,32,40,Discharged
+ADM0320,PAT0328,Neurology,Neuro Ward,2024-03-19,2024-03-22,Emergency,Male,12,26,Discharged
+ADM0321,PAT0387,Cardiology,Cardiac Ward,2024-04-21,2024-04-22,Elective,Male,6,32,Discharged
+ADM0322,PAT0082,General Medicine,Medical Ward,2025-08-27,2025-08-28,Elective,Male,87,55,Discharged
+ADM0323,PAT0325,Orthopedics,Ortho Ward,2025-05-05,2025-05-06,Elective,Male,76,40,Discharged
+ADM0324,PAT0149,Cardiology,Cardiac Ward,2025-02-21,2025-02-24,Elective,Male,60,32,Discharged
+ADM0325,PAT0269,Pediatrics,Children Ward,2025-08-05,2025-08-11,Emergency,Male,88,28,Discharged
+ADM0326,PAT0007,General Medicine,Medical Ward,2025-09-29,2025-09-30,Elective,Male,67,55,Discharged
+ADM0327,PAT0146,General Medicine,Medical Ward,2024-08-03,2024-08-09,Elective,Female,30,55,Discharged
+ADM0328,PAT0164,Cardiology,Cardiac Ward,2024-02-06,2024-02-14,Emergency,Female,46,32,Discharged
+ADM0329,PAT0350,Orthopedics,Ortho Ward,2024-01-28,2024-02-01,Emergency,Male,82,40,Discharged
+ADM0330,PAT0279,Orthopedics,Ortho Ward,2025-12-01,2025-12-08,Elective,Female,47,40,Discharged
+ADM0331,PAT0214,Pediatrics,Children Ward,2025-05-10,2025-05-13,Elective,Female,77,28,Discharged
+ADM0332,PAT0378,Oncology,Oncology Ward,2024-02-08,2024-02-10,Emergency,Female,42,24,Discharged
+ADM0333,PAT0100,Cardiology,Cardiac Ward,2025-05-27,2025-05-28,Elective,Female,32,32,Discharged
+ADM0334,PAT0187,General Medicine,Medical Ward,2024-04-29,2024-05-05,Referral,Male,14,55,Discharged
+ADM0335,PAT0271,Pediatrics,Children Ward,2024-07-05,2024-07-06,Emergency,Male,82,28,Discharged
+ADM0336,PAT0136,Pediatrics,Children Ward,2025-03-03,2025-03-06,Elective,Female,46,28,Discharged
+ADM0337,PAT0227,Neurology,Neuro Ward,2024-04-10,2024-04-14,Emergency,Female,50,26,Discharged
+ADM0338,PAT0236,General Medicine,Medical Ward,2025-01-31,2025-02-03,Emergency,Female,63,55,Discharged
+ADM0339,PAT0014,Orthopedics,Ortho Ward,2025-09-29,2025-10-07,Elective,Male,30,40,Discharged
+ADM0340,PAT0162,Cardiology,Cardiac Ward,2024-10-16,2024-10-27,Elective,Male,2,32,Discharged
+ADM0341,PAT0234,Pediatrics,Children Ward,2024-09-27,2024-09-28,Emergency,Male,35,28,Discharged
+ADM0342,PAT0259,Pediatrics,Children Ward,2024-01-19,,Emergency,Female,41,28,Admitted
+ADM0343,PAT0173,Orthopedics,Ortho Ward,2024-03-04,2024-03-08,Emergency,Female,66,40,Discharged
+ADM0344,PAT0188,Cardiology,Cardiac Ward,2025-10-28,2025-11-03,Elective,Female,38,32,Discharged
+ADM0345,PAT0014,General Medicine,Medical Ward,2024-12-24,2024-12-27,Elective,Female,28,55,Discharged
+ADM0346,PAT0059,Pediatrics,Children Ward,2025-10-09,2025-10-10,Emergency,Male,45,28,Discharged
+ADM0347,PAT0388,Pediatrics,Children Ward,2025-10-29,2025-11-02,Referral,Male,14,28,Discharged
+ADM0348,PAT0427,General Medicine,Medical Ward,2024-11-04,2024-11-05,Elective,Male,8,55,Discharged
+ADM0349,PAT0224,General Medicine,Medical Ward,2025-05-25,2025-05-27,Elective,Female,65,55,Discharged
+ADM0350,PAT0356,General Medicine,Medical Ward,2025-06-07,2025-06-12,Elective,Male,80,55,Discharged
+ADM0351,PAT0364,General Medicine,Medical Ward,2024-05-04,2024-05-18,Elective,Female,82,55,Discharged
+ADM0352,PAT0136,Orthopedics,Ortho Ward,2025-11-07,2025-11-08,Emergency,Female,76,40,Discharged
+ADM0353,PAT0211,Neurology,Neuro Ward,2024-05-13,2024-05-14,Elective,Female,28,26,Discharged
+ADM0354,PAT0098,Orthopedics,Ortho Ward,2025-03-24,2025-03-27,Elective,Male,46,40,Discharged
+ADM0355,PAT0147,General Medicine,Medical Ward,2024-02-18,2024-02-20,Elective,Female,71,55,Discharged
+ADM0356,PAT0072,Neurology,Neuro Ward,2025-06-23,2025-06-25,Emergency,Male,86,26,Discharged
+ADM0357,PAT0376,Oncology,Oncology Ward,2024-12-28,,Emergency,Male,77,24,Admitted
+ADM0358,PAT0010,General Medicine,Medical Ward,2025-05-17,2025-05-20,Referral,Female,43,55,Discharged
+ADM0359,PAT0276,Neurology,Neuro Ward,2025-02-11,2025-02-27,Emergency,Male,87,26,Discharged
+ADM0360,PAT0222,General Medicine,Medical Ward,2024-06-14,2024-06-16,Elective,Female,47,55,Discharged
+ADM0361,PAT0073,Orthopedics,Ortho Ward,2024-11-08,2024-11-09,Emergency,Male,81,40,Discharged
+ADM0362,PAT0255,Orthopedics,Ortho Ward,2024-01-02,2024-01-08,Emergency,Male,42,40,Discharged
+ADM0363,PAT0247,General Medicine,Medical Ward,2024-03-09,2024-03-10,Elective,Female,43,55,Discharged
+ADM0364,PAT0406,Neurology,Neuro Ward,2025-07-25,,Elective,Male,21,26,Admitted
+ADM0365,PAT0379,Cardiology,Cardiac Ward,2025-02-18,2025-02-21,Elective,Male,40,32,Discharged
+ADM0366,PAT0254,Oncology,Oncology Ward,2025-04-21,2025-04-28,Elective,Male,86,24,Discharged
+ADM0367,PAT0426,Pediatrics,Children Ward,2025-08-18,2025-08-23,Emergency,Male,55,28,Discharged
+ADM0368,PAT0205,General Medicine,Medical Ward,2024-09-15,2024-09-19,Emergency,Male,11,55,Discharged
+ADM0369,PAT0093,Orthopedics,Ortho Ward,2024-08-17,2024-08-21,Referral,Female,49,40,Discharged
+ADM0370,PAT0365,Cardiology,Cardiac Ward,2025-09-02,2025-09-13,Elective,Male,32,32,Discharged
+ADM0371,PAT0212,Oncology,Oncology Ward,2024-01-08,2024-01-10,Emergency,Female,52,24,Discharged
+ADM0372,PAT0090,Neurology,Neuro Ward,2025-06-17,2025-06-19,Emergency,Female,63,26,Discharged
+ADM0373,PAT0122,General Medicine,Medical Ward,2025-01-15,2025-01-23,Emergency,Male,55,55,Discharged
+ADM0374,PAT0106,Oncology,Oncology Ward,2024-02-09,2024-02-10,Elective,Male,20,24,Discharged
+ADM0375,PAT0194,Neurology,Neuro Ward,2025-09-20,2025-09-26,Elective,Male,45,26,Discharged
+ADM0376,PAT0234,Orthopedics,Ortho Ward,2024-07-16,2024-07-22,Emergency,Female,40,40,Discharged
+ADM0377,PAT0100,General Medicine,Medical Ward,2025-10-08,2025-10-13,Emergency,Female,29,55,Discharged
+ADM0378,PAT0411,Orthopedics,Ortho Ward,2025-08-17,2025-08-20,Elective,Female,39,40,Discharged
+ADM0379,PAT0226,Orthopedics,Ortho Ward,2025-05-14,2025-05-20,Emergency,Female,59,40,Discharged
+ADM0380,PAT0008,Oncology,Oncology Ward,2025-02-10,2025-02-14,Emergency,Female,2,24,Discharged
+ADM0381,PAT0118,Neurology,Neuro Ward,2024-03-28,,Emergency,Female,29,26,Admitted
+ADM0382,PAT0212,Orthopedics,Ortho Ward,2025-02-05,,Emergency,Female,85,40,Admitted
+ADM0383,PAT0421,Cardiology,Cardiac Ward,2025-10-07,2025-10-20,Emergency,Male,37,32,Discharged
+ADM0384,PAT0132,General Medicine,Medical Ward,2024-05-28,2024-06-02,Referral,Female,14,55,Discharged
+ADM0385,PAT0416,General Medicine,Medical Ward,2024-08-06,2024-08-12,Elective,Female,47,55,Discharged
+ADM0386,PAT0110,General Medicine,Medical Ward,2025-01-24,2025-01-31,Emergency,Male,77,55,Discharged
+ADM0387,PAT0004,Oncology,Oncology Ward,2025-02-08,,Elective,Male,38,24,Admitted
+ADM0388,PAT0392,Orthopedics,Ortho Ward,2025-03-05,2025-03-06,Referral,Male,51,40,Discharged
+ADM0389,PAT0138,Orthopedics,Ortho Ward,2025-06-22,,Referral,Female,12,40,Admitted
+ADM0390,PAT0232,Neurology,Neuro Ward,2025-08-17,2025-08-22,Referral,Male,72,26,Discharged
+ADM0391,PAT0334,Cardiology,Cardiac Ward,2024-03-09,2024-03-13,Emergency,Female,48,32,Discharged
+ADM0392,PAT0392,Neurology,Neuro Ward,2024-01-09,2024-01-11,Elective,Female,10,26,Discharged
+ADM0393,PAT0138,General Medicine,Medical Ward,2024-09-04,2024-09-06,Elective,Male,23,55,Discharged
+ADM0394,PAT0292,Oncology,Oncology Ward,2024-04-03,2024-04-07,Elective,Male,64,24,Discharged
+ADM0395,PAT0120,General Medicine,Medical Ward,2025-08-28,,Emergency,Female,87,55,Admitted
+ADM0396,PAT0061,Neurology,Neuro Ward,2025-02-04,2025-02-05,Elective,Male,28,26,Discharged
+ADM0397,PAT0282,Orthopedics,Ortho Ward,2025-08-25,2025-08-27,Elective,Male,43,40,Discharged
+ADM0398,PAT0230,General Medicine,Medical Ward,2024-06-27,2024-07-07,Emergency,Male,10,55,Discharged
+ADM0399,PAT0382,Orthopedics,Ortho Ward,2024-08-19,2024-08-23,Elective,Male,23,40,Discharged
+ADM0400,PAT0049,Orthopedics,Ortho Ward,2024-03-07,2024-03-10,Emergency,Female,52,40,Discharged
+ADM0401,PAT0369,Neurology,Neuro Ward,2025-09-12,2025-09-13,Emergency,Female,35,26,Discharged
+ADM0402,PAT0130,Oncology,Oncology Ward,2024-06-16,,Elective,Female,17,24,Admitted
+ADM0403,PAT0329,Oncology,Oncology Ward,2025-05-06,2025-05-11,Elective,Male,62,24,Discharged
+ADM0404,PAT0011,Neurology,Neuro Ward,2025-11-01,2025-11-04,Elective,Male,71,26,Discharged
+ADM0405,PAT0066,General Medicine,Medical Ward,2024-05-24,2024-06-03,Elective,Female,15,55,Discharged
+ADM0406,PAT0062,Orthopedics,Ortho Ward,2025-10-06,2025-10-08,Elective,Female,66,40,Discharged
+ADM0407,PAT0350,Oncology,Oncology Ward,2024-02-20,2024-03-04,Emergency,Male,8,24,Discharged
+ADM0408,PAT0130,Neurology,Neuro Ward,2025-03-20,2025-03-26,Elective,Female,71,26,Discharged
+ADM0409,PAT0195,Neurology,Neuro Ward,2024-12-05,2024-12-13,Referral,Male,36,26,Discharged
+ADM0410,PAT0266,Orthopedics,Ortho Ward,2025-12-05,2025-12-10,Emergency,Male,24,40,Discharged
+ADM0411,PAT0412,Neurology,Neuro Ward,2024-02-09,2024-02-13,Emergency,Male,40,26,Discharged
+ADM0412,PAT0256,Oncology,Oncology Ward,2024-05-16,2024-05-20,Elective,Male,60,24,Discharged
+ADM0413,PAT0289,Cardiology,Cardiac Ward,2025-07-10,2025-07-14,Emergency,Female,72,32,Discharged
+ADM0414,PAT0268,Neurology,Neuro Ward,2024-11-27,2024-11-28,Referral,Female,63,26,Discharged
+ADM0415,PAT0043,Oncology,Oncology Ward,2025-01-29,2025-02-01,Elective,Female,7,24,Discharged
+ADM0416,PAT0031,Orthopedics,Ortho Ward,2025-07-21,2025-07-25,Elective,Male,6,40,Discharged
+ADM0417,PAT0306,General Medicine,Medical Ward,2024-02-19,,Elective,Female,73,55,Admitted
+ADM0418,PAT0336,Neurology,Neuro Ward,2024-03-31,,Emergency,Other,83,26,Admitted
+ADM0419,PAT0062,Oncology,Oncology Ward,2025-11-19,2025-11-26,Emergency,Female,49,24,Discharged
+ADM0420,PAT0240,General Medicine,Medical Ward,2024-02-25,2024-03-05,Elective,Female,89,55,Discharged
+ADM0421,PAT0157,Pediatrics,Children Ward,2025-06-22,2025-06-25,Emergency,Male,75,28,Discharged
+ADM0422,PAT0062,Cardiology,Cardiac Ward,2024-05-06,2024-05-14,Emergency,Female,13,32,Discharged
+ADM0423,PAT0238,Cardiology,Cardiac Ward,2024-06-27,2024-06-28,Elective,Female,51,32,Discharged
+ADM0424,PAT0319,Oncology,Oncology Ward,2024-04-22,2024-04-25,Referral,Female,59,24,Discharged
+ADM0425,PAT0027,Cardiology,Cardiac Ward,2024-06-19,2024-06-21,Elective,Male,88,32,Discharged
+ADM0426,PAT0033,Cardiology,Cardiac Ward,2025-03-06,2025-03-27,Emergency,Male,30,32,Discharged
+ADM0427,PAT0299,General Medicine,Medical Ward,2024-07-29,2024-08-02,Emergency,Male,32,55,Discharged
+ADM0428,PAT0221,Orthopedics,Ortho Ward,2024-12-18,2025-01-05,Emergency,Male,15,40,Discharged
+ADM0429,PAT0153,Neurology,Neuro Ward,2024-06-26,2024-06-28,Referral,Female,12,26,Discharged
+ADM0430,PAT0130,General Medicine,Medical Ward,2024-03-24,2024-03-30,Referral,Male,43,55,Discharged
+ADM0431,PAT0210,Neurology,Neuro Ward,2025-11-23,2025-11-28,Emergency,Male,18,26,Discharged
+ADM0432,PAT0361,Cardiology,Cardiac Ward,2024-02-01,2024-02-02,Emergency,Female,31,32,Discharged
+ADM0433,PAT0409,Pediatrics,Children Ward,2024-09-08,2024-09-11,Elective,Male,52,28,Discharged
+ADM0434,PAT0410,Pediatrics,Children Ward,2025-05-29,2025-06-06,Elective,Female,10,28,Discharged
+ADM0435,PAT0041,Neurology,Neuro Ward,2024-03-15,2024-03-17,Elective,Female,12,26,Discharged
+ADM0436,PAT0103,Orthopedics,Ortho Ward,2024-11-12,2024-11-13,Referral,Male,44,40,Discharged
+ADM0437,PAT0206,General Medicine,Medical Ward,2025-09-21,2025-09-25,Emergency,Other,8,55,Discharged
+ADM0438,PAT0138,Cardiology,Cardiac Ward,2025-06-08,2025-06-09,Referral,Male,7,32,Discharged
+ADM0439,PAT0265,General Medicine,Medical Ward,2025-07-27,2025-08-02,Emergency,Female,72,55,Discharged
+ADM0440,PAT0237,Cardiology,Cardiac Ward,2024-08-15,2024-08-20,Elective,Female,55,32,Discharged
+ADM0441,PAT0218,Pediatrics,Children Ward,2025-10-09,2025-10-10,Emergency,Female,41,28,Discharged
+ADM0442,PAT0388,Orthopedics,Ortho Ward,2024-09-24,2024-09-27,Emergency,Male,47,40,Discharged
+ADM0443,PAT0045,Cardiology,Cardiac Ward,2024-05-20,2024-05-23,Elective,Male,30,32,Discharged
+ADM0444,PAT0086,Cardiology,Cardiac Ward,2024-10-13,2024-10-14,Emergency,Male,45,32,Discharged
+ADM0445,PAT0291,General Medicine,Medical Ward,2025-02-15,2025-02-17,Elective,Male,12,55,Discharged
+ADM0446,PAT0160,Orthopedics,Ortho Ward,2024-08-17,2024-08-18,Referral,Female,40,40,Discharged
+ADM0447,PAT0071,Pediatrics,Children Ward,2024-01-09,,Referral,Female,27,28,Admitted
+ADM0448,PAT0415,Neurology,Neuro Ward,2025-11-27,2025-12-02,Referral,Female,50,26,Discharged
+ADM0449,PAT0060,Neurology,Neuro Ward,2025-10-03,,Elective,Male,77,26,Admitted
+ADM0450,PAT0227,Cardiology,Cardiac Ward,2024-02-24,,Elective,Male,76,32,Admitted
+ADM0451,PAT0349,Pediatrics,Children Ward,2025-08-18,2025-08-21,Emergency,Male,90,28,Discharged
+ADM0452,PAT0187,General Medicine,Medical Ward,2024-04-07,2024-04-10,Elective,Female,56,55,Discharged
+ADM0453,PAT0370,Pediatrics,Children Ward,2024-07-25,2024-07-26,Emergency,Male,61,28,Discharged
+ADM0454,PAT0078,Pediatrics,Children Ward,2024-03-04,2024-03-09,Referral,Female,51,28,Discharged
+ADM0455,PAT0242,Cardiology,Cardiac Ward,2024-04-20,,Elective,Female,69,32,Admitted
+ADM0456,PAT0009,Cardiology,Cardiac Ward,2024-05-17,2024-05-18,Elective,Female,62,32,Discharged
+ADM0457,PAT0297,Pediatrics,Children Ward,2024-01-28,,Referral,Male,27,28,Admitted
+ADM0458,PAT0203,Oncology,Oncology Ward,2025-11-15,2025-11-19,Emergency,Female,72,24,Discharged
+ADM0459,PAT0341,General Medicine,Medical Ward,2024-03-08,2024-03-09,Referral,Female,46,55,Discharged
+ADM0460,PAT0347,General Medicine,Medical Ward,2024-11-22,2024-11-28,Referral,Male,75,55,Discharged
+ADM0461,PAT0190,General Medicine,Medical Ward,2024-07-26,2024-08-03,Elective,Male,20,55,Discharged
+ADM0462,PAT0426,General Medicine,Medical Ward,2025-05-08,2025-05-13,Referral,Male,1,55,Discharged
+ADM0463,PAT0351,Cardiology,Cardiac Ward,2025-02-21,2025-02-22,Referral,Female,88,32,Discharged
+ADM0464,PAT0319,Cardiology,Cardiac Ward,2025-02-20,2025-02-23,Elective,Male,45,32,Discharged
+ADM0465,PAT0412,Neurology,Neuro Ward,2025-01-13,2025-01-19,Referral,Male,83,26,Discharged
+ADM0466,PAT0262,Neurology,Neuro Ward,2025-03-20,2025-03-22,Emergency,Female,79,26,Discharged
+ADM0467,PAT0186,General Medicine,Medical Ward,2025-12-24,2026-01-01,Elective,Female,89,55,Discharged
+ADM0468,PAT0261,Orthopedics,Ortho Ward,2024-01-13,2024-01-19,Elective,Female,21,40,Discharged
+ADM0469,PAT0382,Orthopedics,Ortho Ward,2024-09-06,2024-09-12,Emergency,Female,38,40,Discharged
+ADM0470,PAT0278,Oncology,Oncology Ward,2024-12-16,2024-12-25,Emergency,Male,50,24,Discharged
+ADM0471,PAT0343,Orthopedics,Ortho Ward,2024-01-29,2024-01-30,Elective,Male,55,40,Discharged
+ADM0472,PAT0338,Oncology,Oncology Ward,2025-01-02,2025-01-09,Elective,Male,78,24,Discharged
+ADM0473,PAT0327,Orthopedics,Ortho Ward,2024-05-11,2024-05-14,Emergency,Female,13,40,Discharged
+ADM0474,PAT0269,Neurology,Neuro Ward,2025-08-21,2025-08-28,Emergency,Male,72,26,Discharged
+ADM0475,PAT0344,Oncology,Oncology Ward,2025-10-18,2025-10-22,Emergency,Male,6,24,Discharged
+ADM0476,PAT0244,Pediatrics,Children Ward,2024-08-27,2024-08-28,Referral,Male,79,28,Discharged
+ADM0477,PAT0124,Orthopedics,Ortho Ward,2025-05-12,2025-05-15,Referral,Female,46,40,Discharged
+ADM0478,PAT0172,Neurology,Neuro Ward,2024-04-14,2024-04-15,Elective,Male,30,26,Discharged
+ADM0479,PAT0298,General Medicine,Medical Ward,2025-02-23,2025-03-04,Referral,Male,23,55,Discharged
+ADM0480,PAT0333,Orthopedics,Ortho Ward,2024-07-21,2024-07-23,Elective,Male,80,40,Discharged
+ADM0481,PAT0046,Neurology,Neuro Ward,2024-05-28,2024-06-05,Elective,Female,52,26,Discharged
+ADM0482,PAT0307,Neurology,Neuro Ward,2025-08-23,2025-08-30,Elective,Female,3,26,Discharged
+ADM0483,PAT0325,Cardiology,Cardiac Ward,2025-05-05,2025-05-06,Referral,Female,85,32,Discharged
+ADM0484,PAT0216,Orthopedics,Ortho Ward,2024-06-02,2024-06-09,Emergency,Male,15,40,Discharged
+ADM0485,PAT0092,Cardiology,Cardiac Ward,2024-06-10,2024-06-15,Emergency,Female,31,32,Discharged
+ADM0486,PAT0363,Cardiology,Cardiac Ward,2024-06-03,2024-06-06,Emergency,Female,55,32,Discharged
+ADM0487,PAT0377,Pediatrics,Children Ward,2025-07-26,2025-08-04,Emergency,Male,1,28,Discharged
+ADM0488,PAT0256,Orthopedics,Ortho Ward,2024-05-04,2024-05-05,Referral,Male,32,40,Discharged
+ADM0489,PAT0017,Orthopedics,Ortho Ward,2025-05-15,2025-05-16,Elective,Female,26,40,Discharged
+ADM0490,PAT0038,Cardiology,Cardiac Ward,2024-08-06,2024-08-08,Elective,Male,22,32,Discharged
+ADM0491,PAT0066,Cardiology,Cardiac Ward,2024-02-28,2024-03-02,Elective,Male,17,32,Discharged
+ADM0492,PAT0164,Oncology,Oncology Ward,2025-07-07,2025-07-11,Elective,Male,66,24,Discharged
+ADM0493,PAT0274,Orthopedics,Ortho Ward,2024-04-30,2024-05-03,Elective,Male,77,40,Discharged
+ADM0494,PAT0091,Neurology,Neuro Ward,2025-12-03,2025-12-14,Elective,Male,82,26,Discharged
+ADM0495,PAT0419,Neurology,Neuro Ward,2025-06-16,2025-06-20,Elective,Female,42,26,Discharged
+ADM0496,PAT0088,Pediatrics,Children Ward,2024-05-17,2024-05-20,Referral,Female,23,28,Discharged
+ADM0497,PAT0037,Neurology,Neuro Ward,2025-09-18,2025-09-21,Elective,Female,44,26,Discharged
+ADM0498,PAT0205,Neurology,Neuro Ward,2024-07-10,2024-07-15,Emergency,Female,30,26,Discharged
+ADM0499,PAT0339,Cardiology,Cardiac Ward,2024-11-06,2024-11-10,Elective,Male,34,32,Discharged
+ADM0500,PAT0215,General Medicine,Medical Ward,2025-12-02,2025-12-03,Emergency,Male,64,55,Discharged
+ADM0501,PAT0037,Oncology,Oncology Ward,2025-04-27,2025-05-06,Elective,Male,18,24,Discharged
+ADM0502,PAT0295,Cardiology,Cardiac Ward,2025-12-01,2025-12-02,Emergency,Female,30,32,Discharged
+ADM0503,PAT0281,General Medicine,Medical Ward,2024-03-27,2024-03-30,Emergency,Female,25,55,Discharged
+ADM0504,PAT0195,Orthopedics,Ortho Ward,2024-05-30,2024-06-05,Elective,Male,60,40,Discharged
+ADM0505,PAT0244,Pediatrics,Children Ward,2025-11-14,,Elective,Female,90,28,Admitted
+ADM0506,PAT0180,Neurology,Neuro Ward,2024-11-08,2024-11-14,Elective,Female,57,26,Discharged
+ADM0507,PAT0234,General Medicine,Medical Ward,2024-09-25,2024-09-27,Elective,Female,39,55,Discharged
+ADM0508,PAT0306,Orthopedics,Ortho Ward,2025-03-29,2025-03-30,Emergency,Male,62,40,Discharged
+ADM0509,PAT0293,Neurology,Neuro Ward,2024-09-17,2024-09-20,Referral,Male,34,26,Discharged
+ADM0510,PAT0218,General Medicine,Medical Ward,2025-06-18,2025-06-19,Emergency,Female,25,55,Discharged
+ADM0511,PAT0095,General Medicine,Medical Ward,2024-07-11,2024-07-16,Emergency,Female,73,55,Discharged
+ADM0512,PAT0120,General Medicine,Medical Ward,2024-01-21,2024-01-29,Emergency,Male,51,55,Discharged
+ADM0513,PAT0159,Orthopedics,Ortho Ward,2024-04-12,2024-04-13,Referral,Female,19,40,Discharged
+ADM0514,PAT0225,Oncology,Oncology Ward,2024-01-02,2024-01-04,Elective,Female,83,24,Discharged
+ADM0515,PAT0017,Oncology,Oncology Ward,2024-06-14,2024-06-15,Emergency,Female,76,24,Discharged
+ADM0516,PAT0319,General Medicine,Medical Ward,2025-04-29,2025-05-04,Emergency,Female,28,55,Discharged
+ADM0517,PAT0062,Neurology,Neuro Ward,2024-11-09,2024-11-12,Emergency,Male,9,26,Discharged
+ADM0518,PAT0013,Oncology,Oncology Ward,2025-08-16,2025-08-20,Referral,Female,43,24,Discharged
+ADM0519,PAT0131,Orthopedics,Ortho Ward,2024-05-09,2024-05-12,Elective,Female,78,40,Discharged
+ADM0520,PAT0107,Orthopedics,Ortho Ward,2025-09-24,2025-09-27,Elective,Female,49,40,Discharged
+ADM0521,PAT0228,Oncology,Oncology Ward,2025-04-21,,Elective,Female,41,24,Admitted
+ADM0522,PAT0398,General Medicine,Medical Ward,2024-09-07,2024-09-26,Emergency,Male,17,55,Discharged
+ADM0523,PAT0379,Neurology,Neuro Ward,2024-06-04,2024-06-05,Emergency,Female,31,26,Discharged
+ADM0524,PAT0087,Oncology,Oncology Ward,2025-12-01,2025-12-02,Referral,Female,90,24,Discharged
+ADM0525,PAT0136,Orthopedics,Ortho Ward,2024-09-04,2024-09-08,Emergency,Female,39,40,Discharged
+ADM0526,PAT0246,Cardiology,Cardiac Ward,2024-12-29,2024-12-30,Elective,Female,14,32,Discharged
+ADM0527,PAT0087,Cardiology,Cardiac Ward,2025-04-01,2025-04-03,Elective,Female,54,32,Discharged
+ADM0528,PAT0187,General Medicine,Medical Ward,2024-11-17,2024-11-18,Elective,Other,20,55,Discharged
+ADM0529,PAT0421,Oncology,Oncology Ward,2025-10-05,2025-10-10,Emergency,Female,61,24,Discharged
+ADM0530,PAT0115,Orthopedics,Ortho Ward,2024-03-10,2024-03-11,Referral,Female,33,40,Discharged
+ADM0531,PAT0079,General Medicine,Medical Ward,2025-02-17,2025-02-18,Elective,Female,90,55,Discharged
+ADM0532,PAT0279,Oncology,Oncology Ward,2024-05-05,2024-05-08,Elective,Female,23,24,Discharged
+ADM0533,PAT0096,General Medicine,Medical Ward,2025-10-15,2025-10-17,Elective,Male,40,55,Discharged
+ADM0534,PAT0078,General Medicine,Medical Ward,2025-04-20,2025-04-28,Elective,Male,32,55,Discharged
+ADM0535,PAT0169,Cardiology,Cardiac Ward,2024-02-15,2024-02-21,Elective,Female,47,32,Discharged
+ADM0536,PAT0284,Cardiology,Cardiac Ward,2025-07-04,2025-07-06,Emergency,Female,22,32,Discharged
+ADM0537,PAT0408,General Medicine,Medical Ward,2024-11-17,2024-11-24,Elective,Male,17,55,Discharged
+ADM0538,PAT0318,Oncology,Oncology Ward,2024-08-01,2024-08-04,Emergency,Male,64,24,Discharged
+ADM0539,PAT0339,Cardiology,Cardiac Ward,2024-04-09,2024-04-13,Emergency,Female,37,32,Discharged
+ADM0540,PAT0188,Orthopedics,Ortho Ward,2025-04-17,2025-04-23,Elective,Female,59,40,Discharged
+ADM0541,PAT0159,Orthopedics,Ortho Ward,2024-05-02,2024-05-07,Elective,Male,27,40,Discharged
+ADM0542,PAT0320,General Medicine,Medical Ward,2025-01-28,2025-02-03,Elective,Female,69,55,Discharged
+ADM0543,PAT0139,Neurology,Neuro Ward,2024-05-26,2024-05-30,Referral,Female,54,26,Discharged
+ADM0544,PAT0413,General Medicine,Medical Ward,2025-04-25,2025-05-03,Elective,Male,65,55,Discharged
+ADM0545,PAT0138,General Medicine,Medical Ward,2024-08-17,2024-08-24,Elective,Female,79,55,Discharged
+ADM0546,PAT0236,Pediatrics,Children Ward,2025-03-06,2025-03-07,Referral,Female,72,28,Discharged
+ADM0547,PAT0066,Oncology,Oncology Ward,2025-03-22,2025-03-28,Referral,Male,71,24,Discharged
+ADM0548,PAT0054,Orthopedics,Ortho Ward,2025-04-02,,Referral,Male,46,40,Admitted
+ADM0549,PAT0168,Pediatrics,Children Ward,2025-04-08,2025-04-10,Elective,Female,6,28,Discharged
+ADM0550,PAT0211,General Medicine,Medical Ward,2024-01-23,2024-01-29,Elective,Female,49,55,Discharged
+ADM0551,PAT0003,General Medicine,Medical Ward,2024-02-08,2024-02-12,Emergency,Male,58,55,Discharged
+ADM0552,PAT0306,Pediatrics,Children Ward,2024-07-23,2024-07-26,Emergency,Male,2,28,Discharged
+ADM0553,PAT0413,Orthopedics,Ortho Ward,2025-10-07,2025-10-09,Elective,Male,32,40,Discharged
+ADM0554,PAT0332,Oncology,Oncology Ward,2025-03-22,2025-03-26,Elective,Male,12,24,Discharged
+ADM0555,PAT0347,Oncology,Oncology Ward,2025-12-08,,Elective,Female,38,24,Admitted
+ADM0556,PAT0400,General Medicine,Medical Ward,2025-06-12,2025-06-19,Referral,Female,11,55,Discharged
+ADM0557,PAT0088,Cardiology,Cardiac Ward,2025-05-13,2025-05-19,Elective,Male,21,32,Discharged
+ADM0558,PAT0103,Cardiology,Cardiac Ward,2024-05-18,2024-05-20,Elective,Female,33,32,Discharged
+ADM0559,PAT0080,General Medicine,Medical Ward,2024-03-03,2024-03-05,Elective,Female,28,55,Discharged
+ADM0560,PAT0306,Orthopedics,Ortho Ward,2024-01-11,2024-01-14,Emergency,Male,55,40,Discharged
+ADM0561,PAT0419,Neurology,Neuro Ward,2025-06-27,2025-06-29,Emergency,Female,44,26,Discharged
+ADM0562,PAT0422,Pediatrics,Children Ward,2024-10-07,2024-10-10,Elective,Male,75,28,Discharged
+ADM0563,PAT0113,General Medicine,Medical Ward,2024-11-03,2024-11-04,Elective,Female,26,55,Discharged
+ADM0564,PAT0362,Neurology,Neuro Ward,2024-04-19,2024-04-24,Elective,Male,3,26,Discharged
+ADM0565,PAT0412,Neurology,Neuro Ward,2025-02-27,2025-03-02,Elective,Male,29,26,Discharged
+ADM0566,PAT0203,Pediatrics,Children Ward,2024-11-04,2024-11-10,Elective,Male,44,28,Discharged
+ADM0567,PAT0019,Neurology,Neuro Ward,2025-10-02,2025-10-07,Elective,Female,88,26,Discharged
+ADM0568,PAT0388,General Medicine,Medical Ward,2024-09-16,2024-09-20,Emergency,Other,82,55,Discharged
+ADM0569,PAT0037,General Medicine,Medical Ward,2024-05-23,2024-05-29,Elective,Female,19,55,Discharged
+ADM0570,PAT0108,General Medicine,Medical Ward,2024-11-20,2024-11-25,Referral,Female,65,55,Discharged
+ADM0571,PAT0054,Cardiology,Cardiac Ward,2024-05-28,2024-06-04,Elective,Male,80,32,Discharged
+ADM0572,PAT0350,Neurology,Neuro Ward,2025-08-05,2025-08-08,Referral,Female,71,26,Discharged
+ADM0573,PAT0237,Pediatrics,Children Ward,2025-10-23,2025-11-15,Elective,Female,2,28,Discharged
+ADM0574,PAT0139,Pediatrics,Children Ward,2025-06-25,2025-07-02,Elective,Male,7,28,Discharged
+ADM0575,PAT0008,Cardiology,Cardiac Ward,2024-07-07,2024-07-11,Emergency,Female,62,32,Discharged
+ADM0576,PAT0195,Neurology,Neuro Ward,2025-02-19,2025-02-20,Elective,Male,79,26,Discharged
+ADM0577,PAT0030,Neurology,Neuro Ward,2025-12-30,2026-01-02,Elective,Male,47,26,Discharged
+ADM0578,PAT0400,General Medicine,Medical Ward,2024-08-17,2024-08-25,Referral,Male,60,55,Discharged
+ADM0579,PAT0204,Cardiology,Cardiac Ward,2024-10-08,2024-10-10,Emergency,Female,37,32,Discharged
+ADM0580,PAT0314,Neurology,Neuro Ward,2025-01-08,2025-01-09,Referral,Female,18,26,Discharged
+ADM0581,PAT0138,General Medicine,Medical Ward,2025-07-20,2025-07-21,Referral,Female,47,55,Discharged
+ADM0582,PAT0114,General Medicine,Medical Ward,2024-04-22,2024-04-24,Elective,Female,47,55,Discharged
+ADM0583,PAT0078,Orthopedics,Ortho Ward,2025-03-23,2025-03-27,Elective,Male,46,40,Discharged
+ADM0584,PAT0204,Neurology,Neuro Ward,2024-01-15,2024-01-23,Referral,Female,34,26,Discharged
+ADM0585,PAT0023,Orthopedics,Ortho Ward,2025-04-17,2025-04-18,Elective,Male,85,40,Discharged
+ADM0586,PAT0221,Cardiology,Cardiac Ward,2024-01-11,2024-01-14,Emergency,Male,56,32,Discharged
+ADM0587,PAT0081,Orthopedics,Ortho Ward,2025-01-31,,Emergency,Male,73,40,Admitted
+ADM0588,PAT0165,Orthopedics,Ortho Ward,2025-08-29,2025-09-10,Emergency,Female,22,40,Discharged
+ADM0589,PAT0136,Cardiology,Cardiac Ward,2024-07-19,2024-07-23,Elective,Female,45,32,Discharged
+ADM0590,PAT0260,General Medicine,Medical Ward,2024-12-23,2024-12-28,Elective,Male,59,55,Discharged
+ADM0591,PAT0064,Orthopedics,Ortho Ward,2025-05-11,2025-05-12,Elective,Female,33,40,Discharged
+ADM0592,PAT0155,Oncology,Oncology Ward,2024-08-26,2024-08-31,Referral,Female,60,24,Discharged
+ADM0593,PAT0120,Oncology,Oncology Ward,2025-11-04,2025-11-07,Elective,Male,81,24,Discharged
+ADM0594,PAT0373,Pediatrics,Children Ward,2024-06-22,2024-06-23,Emergency,Male,72,28,Discharged
+ADM0595,PAT0333,Neurology,Neuro Ward,2024-08-26,2024-08-28,Elective,Male,20,26,Discharged
+ADM0596,PAT0011,Cardiology,Cardiac Ward,2025-12-28,2026-01-01,Referral,Male,45,32,Discharged
+ADM0597,PAT0196,Cardiology,Cardiac Ward,2025-05-06,2025-05-07,Emergency,Female,78,32,Discharged
+ADM0598,PAT0369,General Medicine,Medical Ward,2024-05-17,2024-05-26,Emergency,Female,79,55,Discharged
+ADM0599,PAT0185,Orthopedics,Ortho Ward,2025-04-16,2025-04-18,Emergency,Female,87,40,Discharged
+ADM0600,PAT0415,Pediatrics,Children Ward,2025-07-18,2025-07-26,Emergency,Male,62,28,Discharged
+ADM0021,PAT0385,Pediatrics,Children Ward,2024-01-08,2024-01-11,Elective,Female,22,28,Discharged

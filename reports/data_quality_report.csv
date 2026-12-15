@@ -1,0 +1,12 @@
+Check,Count,Action
+Raw rows,601,Source row count
+Duplicate admission IDs removed,1,Keep first admission_id
+Invalid age values,1,Set to null; valid range 0-120
+Invalid bed capacity values,1,Replace using department capacity lookup
+Invalid admission dates,0,Exclude rows without valid admission date
+Discharge before admission,0,Set invalid discharge_date to null
+Status-discharge mismatches fixed,1,Aligned status with discharge_date presence
+Missing discharge dates,47,Retain as currently admitted
+Same-day discharges,1,LOS = 0 days
+Potential overlapping stay pairs,37,Logged to reports/potential_overlapping_stays.csv
+Clean rows,600,Rows after cleaning

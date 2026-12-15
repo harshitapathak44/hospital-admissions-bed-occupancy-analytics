@@ -1,0 +1,63 @@
+// ============================================================================
+// Power BI DAX Measures - Hospital Admissions & Bed Occupancy Dashboard
+// Tables:
+//   - hospital_admissions_clean (admission_id, patient_id, department, admission_date,
+//     discharge_date, admission_type, gender, age, length_of_stay_days,
+//     is_same_day_discharge, is_currently_admitted)
+//   - daily_bed_occupancy (date, department, bed_capacity, occupied_beds,
+//     available_beds, occupancy_pct)
+//   - Departments (department, bed_capacity)
+//   - Calendar (Date)
+// ============================================================================
+
+Total Admissions =
+COUNTROWS ( hospital_admissions_clean )
+
+Discharged Admissions =
+CALCULATE (
+    COUNTROWS ( hospital_admissions_clean ),
+    NOT ISBLANK ( hospital_admissions_clean[discharge_date] )
+)
+
+Currently Admitted =
+CALCULATE (
+    COUNTROWS ( hospital_admissions_clean ),
+    hospital_admissions_clean[is_currently_admitted] = TRUE ()
+)
+
+Same-Day Discharges =
+CALCULATE (
+    COUNTROWS ( hospital_admissions_clean ),
+    hospital_admissions_clean[is_same_day_discharge] = TRUE ()
+)
+
+Average Completed LOS (Days) =
+AVERAGE ( hospital_admissions_clean[length_of_stay_days] )
+
+Emergency Admissions =
+CALCULATE (
+    COUNTROWS ( hospital_admissions_clean ),
+    hospital_admissions_clean[admission_type] = "Emergency"
+)
+
+Emergency Share % =
+DIVIDE ( [Emergency Admissions], [Total Admissions], 0 )
+
+Total Bed Capacity =
+SUM ( Departments[bed_capacity] )
+
+Average Occupied Beds =
+AVERAGE ( daily_bed_occupancy[occupied_beds] )
+
+Average Bed Occupancy % =
+DIVIDE (
+    SUM ( daily_bed_occupancy[occupied_beds] ),
+    SUM ( daily_bed_occupancy[bed_capacity] ),
+    0
+)
+
+Peak Daily Occupancy % =
+MAX ( daily_bed_occupancy[occupancy_pct] ) / 100
+
+Available Beds (Avg) =
+AVERAGE ( daily_bed_occupancy[available_beds] )
